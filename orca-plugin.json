@@ -1,0 +1,31 @@
+{
+  "manifestVersion": 2,
+  "id": "warp-theme",
+  "name": "Warp Theme",
+  "version": "0.1.0",
+  "description": "Warp's default Dark terminal colours and its Hack font for Orca's terminal.",
+  "engines": {
+    "orca": ">=1.4.253"
+  },
+  "execution": "data",
+  "contributes": {
+    "terminalThemes": [
+      {
+        "id": "warp-dark",
+        "title": "Warp Dark",
+        "path": "terminal/warp-dark.json"
+      }
+    ],
+    "fonts": [
+      {
+        "family": "Hack",
+        "faces": [
+          { "path": "fonts/hack-regular.woff2", "weight": "400" },
+          { "path": "fonts/hack-bold.woff2", "weight": "700" },
+          { "path": "fonts/hack-italic.woff2", "weight": "400", "style": "italic" },
+          { "path": "fonts/hack-bolditalic.woff2", "weight": "700", "style": "italic" }
+        ]
+      }
+    ]
+  }
+}
